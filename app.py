@@ -59,7 +59,7 @@ estado["codigo"] = estado["State"].map(ABREV)
 # -----------------------------------------------------------------------------
 # Encabezado con el id_estudiante bien visible
 # -----------------------------------------------------------------------------
-st.title(f"📊 Dashboard de Ventas — ID Estudiante: {ID_ESTUDIANTE}")
+st.title(f" Dashboard de Ventas — ID Estudiante: {ID_ESTUDIANTE}")
 st.caption("Práctica 7 · Analítica Empresarial y Dashboards con PySpark · Superstore Sales Dataset")
 
 # -----------------------------------------------------------------------------
