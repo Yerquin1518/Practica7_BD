@@ -83,12 +83,12 @@ mejor_region = region.sort_values("ventas_totales", ascending=False).iloc[0]
 mejor_cliente = top10_clientes.sort_values("total_gastado", ascending=False).iloc[0]
 
 c1, c2, c3, c4 = st.columns(4)
-c1.metric("💰 Ventas totales", f"${ventas_total:,.0f}")
-c2.metric("🏆 Producto #1", mejor_prod["Product Name"][:28],
+c1.metric(" Ventas totales", f"${ventas_total:,.0f}")
+c2.metric(" Producto #1", mejor_prod["Product Name"][:28],
           f"${mejor_prod['ventas_totales']:,.0f}", delta_color="off")
-c3.metric("🌎 Mejor región", mejor_region["Region"],
+c3.metric(" Mejor región", mejor_region["Region"],
           f"${mejor_region['ventas_totales']:,.0f}", delta_color="off")
-c4.metric("👤 Mejor cliente", mejor_cliente["Customer Name"],
+c4.metric(" Mejor cliente", mejor_cliente["Customer Name"],
           f"${mejor_cliente['total_gastado']:,.0f}", delta_color="off")
 
 st.divider()
@@ -165,7 +165,7 @@ with col_cli:
 # -----------------------------------------------------------------------------
 # Hipótesis (si están los CSV de la Parte C)
 # -----------------------------------------------------------------------------
-with st.expander("🔎 Hipótesis: segmento y categoría en la región West"):
+with st.expander(" Hipótesis: segmento y categoría en la región West"):
     try:
         h_cat = cargar("hipotesis_west_categoria")
         h_seg = cargar("hipotesis_west_segmento")
